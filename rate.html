@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>قيّم تجربتك في يافا</title>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;500;700&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f7f0e4;--bg2:#eee2cf;--card:#fffaf1;--ink:#2a1a17;--mut:#6b574f;--fill:#6b0d12;--onfill:#fbf3e6;--acc:#6b0d12;--gold:#a07a33;--line:rgba(107,13,18,.2);--lf:none;
+--fh:'Cormorant Garamond',serif;--fb:'Jost',sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#140c0b;--bg2:#1e1311;--card:#241816;--ink:#f3e8d6;--mut:#bba894;--fill:#8c1a20;--acc:#eaa9a2;--gold:#d6ab5c;--line:rgba(214,171,92,.28);--lf:brightness(2.3) saturate(.7);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#140c0b;--bg2:#1e1311;--card:#241816;--ink:#f3e8d6;--mut:#bba894;--fill:#8c1a20;--acc:#eaa9a2;--gold:#d6ab5c;--line:rgba(214,171,92,.28);--lf:brightness(2.3) saturate(.7);color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 4.5rem);scroll-behavior:smooth;height:auto}
+html[lang=ar]{--fh:'Reem Kufi',sans-serif;--fb:'Tajawal',sans-serif}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.7 var(--fb);transition:background .4s,color .4s}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+h1,h2,h3{font-family:var(--fh);font-weight:700;line-height:1.2;margin:0}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+main{max-width:34rem;margin:auto;padding:1rem}
+.top{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.top a{display:flex;align-items:center;gap:.5rem;text-decoration:none;font-weight:700}.top img{height:2.6rem;filter:var(--lf)}
+h1{color:var(--acc);font-size:1.9rem;margin:1.2rem 0 .3rem}
+.card,fieldset.card{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1rem 1.1rem;margin:0 0 1rem;min-width:0}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+.q{display:block;font-weight:700;margin-bottom:.6rem;float:inline-start;width:100%}.q+*{clear:both}
+.stars{display:flex;flex-direction:row-reverse;justify-content:center}
+input[type=radio]{position:absolute;opacity:0;width:1px;height:1px}
+.stars label{font-size:3rem;color:var(--line);cursor:pointer;padding:0 .15rem}
+.stars input:checked~label{color:var(--gold)}
+.stars input:focus-visible+label{outline:3px solid var(--gold)}
+.r{padding:.6rem 0;border-top:1px dashed var(--line)}.r legend{font-weight:500;padding:0}
+.sc5{display:grid;grid-template-columns:repeat(5,1fr);gap:.25rem;margin-top:.4rem}
+.sc5 label{display:flex;flex-direction:column;align-items:center;text-align:center;border:1px solid var(--line);border-radius:.7rem;padding:.3rem 0;cursor:pointer}
+.sc5 b{font-size:1.5rem}.sc5 small{font-size:.7rem;line-height:1.3}
+.sc5 label:has(:checked),.o:has(:checked){background:var(--fill);color:var(--onfill);border-color:var(--fill)}
+label:has(:focus-visible){outline:3px solid var(--gold)}
+.o{display:block;border:1px solid var(--line);border-radius:2rem;padding:.45rem 1rem;margin-bottom:.4rem;cursor:pointer}
+input[type=text],input[type=tel],textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:.7rem;padding:.6rem .8rem}
+.hp{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.btn{width:100%;border:0;border-radius:3rem;background:var(--fill);color:var(--onfill);padding:.85rem;font-weight:700}
+.btn:disabled{opacity:.5}#err{color:var(--acc);font-weight:700;text-align:center}
+#done{text-align:center}[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><a href="index.html"><img src="assets/logo.png" alt=""><span data-en="Back to the site">الرجوع للموقع</span></a></div>
+<h1 data-en="Rate your visit to Yafa Coffee House ☕">قيّم تجربتك في يافا كوفي هاوس ☕</h1>
+<p data-en="Your opinion matters. Take a minute and help us get better 🤎">رأيك يهمنا! خذ دقيقة وقيّم زيارتك، وساعدنا نصير أحسن 🤎</p>
+<form name="yafa-rating" method="POST" data-netlify="true" netlify-honeypot="website">
+<input type="hidden" name="form-name" value="yafa-rating">
+<p class="hp"><input name="website" tabindex="-1" autocomplete="off"></p>
+<fieldset class="card"><legend class="q" data-en="How was your experience overall? *">كيف كانت تجربتك بشكل عام؟ *</legend><div class="stars"><input type="radio" name="overall" id="s5" value="5" required><label for="s5" aria-label="5">★</label><input type="radio" name="overall" id="s4" value="4" required><label for="s4" aria-label="4">★</label><input type="radio" name="overall" id="s3" value="3" required><label for="s3" aria-label="3">★</label><input type="radio" name="overall" id="s2" value="2" required><label for="s2" aria-label="2">★</label><input type="radio" name="overall" id="s1" value="1" required><label for="s1" aria-label="1">★</label></div></fieldset>
+<div class="card"><p class="q" data-en="Rate the details">قيّم التفاصيل</p><div style="clear:both"><fieldset class="r"><legend data-en="Drinks">المشروبات</legend><div class="sc5"><label><input type="radio" name="drinks" value="ممتاز"><b>🤩</b><small data-en="Excellent">ممتاز</small></label><label><input type="radio" name="drinks" value="جيد جداً"><b>😀</b><small data-en="Very good">جيد جداً</small></label><label><input type="radio" name="drinks" value="جيد"><b>🙂</b><small data-en="Good">جيد</small></label><label><input type="radio" name="drinks" value="مقبول"><b>😐</b><small data-en="Fair">مقبول</small></label><label><input type="radio" name="drinks" value="سيء"><b>😞</b><small data-en="Bad">سيء</small></label></div></fieldset><fieldset class="r"><legend data-en="Desserts and food">الحلويات والأكل</legend><div class="sc5"><label><input type="radio" name="food" value="ممتاز"><b>🤩</b><small data-en="Excellent">ممتاز</small></label><label><input type="radio" name="food" value="جيد جداً"><b>😀</b><small data-en="Very good">جيد جداً</small></label><label><input type="radio" name="food" value="جيد"><b>🙂</b><small data-en="Good">جيد</small></label><label><input type="radio" name="food" value="مقبول"><b>😐</b><small data-en="Fair">مقبول</small></label><label><input type="radio" name="food" value="سيء"><b>😞</b><small data-en="Bad">سيء</small></label></div></fieldset><fieldset class="r"><legend data-en="Service">الخدمة</legend><div class="sc5"><label><input type="radio" name="service" value="ممتاز"><b>🤩</b><small data-en="Excellent">ممتاز</small></label><label><input type="radio" name="service" value="جيد جداً"><b>😀</b><small data-en="Very good">جيد جداً</small></label><label><input type="radio" name="service" value="جيد"><b>🙂</b><small data-en="Good">جيد</small></label><label><input type="radio" name="service" value="مقبول"><b>😐</b><small data-en="Fair">مقبول</small></label><label><input type="radio" name="service" value="سيء"><b>😞</b><small data-en="Bad">سيء</small></label></div></fieldset><fieldset class="r"><legend data-en="Atmosphere and place">الجو والمكان</legend><div class="sc5"><label><input type="radio" name="place" value="ممتاز"><b>🤩</b><small data-en="Excellent">ممتاز</small></label><label><input type="radio" name="place" value="جيد جداً"><b>😀</b><small data-en="Very good">جيد جداً</small></label><label><input type="radio" name="place" value="جيد"><b>🙂</b><small data-en="Good">جيد</small></label><label><input type="radio" name="place" value="مقبول"><b>😐</b><small data-en="Fair">مقبول</small></label><label><input type="radio" name="place" value="سيء"><b>😞</b><small data-en="Bad">سيء</small></label></div></fieldset><fieldset class="r"><legend data-en="Cleanliness">النظافة</legend><div class="sc5"><label><input type="radio" name="clean" value="ممتاز"><b>🤩</b><small data-en="Excellent">ممتاز</small></label><label><input type="radio" name="clean" value="جيد جداً"><b>😀</b><small data-en="Very good">جيد جداً</small></label><label><input type="radio" name="clean" value="جيد"><b>🙂</b><small data-en="Good">جيد</small></label><label><input type="radio" name="clean" value="مقبول"><b>😐</b><small data-en="Fair">مقبول</small></label><label><input type="radio" name="clean" value="سيء"><b>😞</b><small data-en="Bad">سيء</small></label></div></fieldset></div></div>
+<fieldset class="card"><legend class="q" data-en="How did you hear about Yafa?">كيف عرفت عن يافا؟</legend><div><label class="o"><input type="radio" name="source" value="إنستغرام"><span data-en="Instagram">إنستغرام</span></label><label class="o"><input type="radio" name="source" value="فيسبوك"><span data-en="Facebook">فيسبوك</span></label><label class="o"><input type="radio" name="source" value="صديق"><span data-en="A friend">صديق</span></label><label class="o"><input type="radio" name="source" value="مرّيت من جنب المحل"><span data-en="I walked past">مرّيت من جنب المحل</span></label><label class="o"><input type="radio" name="source" value="الجامعة"><span data-en="University">الجامعة</span></label><label class="o"><input type="radio" name="source" value="أخرى"><span data-en="Other">أخرى</span></label><input type="text" name="source_other" aria-label="أخرى" maxlength="100" hidden></div></fieldset>
+<fieldset class="card"><legend class="q" data-en="Would you recommend Yafa to your friends?">هل تنصح أصحابك بيافا؟</legend><div><label class="o"><input type="radio" name="recommend" value="أكيد 👍"><span data-en="Definitely 👍">أكيد 👍</span></label><label class="o"><input type="radio" name="recommend" value="ممكن"><span data-en="Maybe">ممكن</span></label><label class="o"><input type="radio" name="recommend" value="لا"><span data-en="No">لا</span></label></div></fieldset>
+<label class="card" style="display:block"><span class="q" data-en="What did you like most? (e.g. Spanish latte)">شو أكثر إشي عجبك؟ (مثلاً: السبانيش لاتيه)</span><input type="text" name="liked" maxlength="200"></label>
+<label class="card" style="display:block"><span class="q" data-en="Notes or suggestions">ملاحظاتك أو اقتراحاتك</span><textarea name="notes" rows="3" maxlength="1000"></textarea></label>
+<label class="card" style="display:block"><span class="q" data-en="Name">الاسم</span><input type="text" name="name" autocomplete="name" maxlength="60"></label>
+<label class="card" style="display:block"><span class="q" data-en="Phone number * (e.g. 0791234567)">رقم الهاتف * (مثال: 0791234567)</span><input type="tel" name="phone" dir="ltr" autocomplete="tel" required maxlength="20"></label>
+<div class="card"><p class="q" data-en="Offers and news">العروض والأخبار</p><label style="clear:both;display:block"><input type="checkbox" name="offers" value="نعم"> <span data-en="I agree to receive Yafa offers and news on WhatsApp">موافق أستلم عروض وأخبار يافا على واتساب</span></label></div>
+<p id="err" role="alert"></p>
+<button class="btn" data-en="Send">إرسال</button>
+</form>
+<div class="card" id="done" hidden><h2 data-en="Thank you, your rating was sent 🤎">شكراً إلك، وصلنا تقييمك 🤎</h2><p><a href="index.html" data-en="Back to the site">الرجوع للموقع</a></p></div>
+</main>
+<script>
+const $=s=>document.querySelector(s),F=$("form");
+let en=false;try{en=localStorage.getItem("yl")=="en";const th=localStorage.getItem("yt");if(th)document.documentElement.dataset.theme=th;const z=+localStorage.getItem("yf");if(z)document.documentElement.style.fontSize=z*100+"%"}catch(e){}
+if(en){const d=document.documentElement;d.lang="en";d.dir="ltr";document.title="Rate your Yafa visit";document.querySelectorAll("[data-en]").forEach(e=>e.textContent=e.dataset.en)}
+F.addEventListener("change",()=>{const o=F.querySelector('[name=source]:checked');F.source_other.hidden=!(o&&o.value=="أخرى")});
+F.addEventListener("input",()=>$("#err").textContent="");
+F.addEventListener("submit",async e=>{e.preventDefault();
+const digits=F.phone.value.replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/[\s()-]/g,"");
+if(!/^(07[789]\d{7}|(\+|00)\d{8,15})$/.test(digits)){$("#err").textContent=en?"Check the phone number, e.g. 0791234567.":"تأكد من رقم الهاتف، مثال: 0791234567";F.phone.focus();return}
+F.phone.value=digits;const b=F.querySelector("button");b.disabled=true;
+try{const r=await fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(F)).toString()});
+if(!r.ok)throw 0;F.hidden=true;$("#done").hidden=false;scrollTo(0,0)}
+catch(x){b.disabled=false;$("#err").textContent=en?"Your rating was not sent. Check your connection and try again.":"ما انبعت التقييم. تأكد من الإنترنت وجرب مرة ثانية."}});
+</script>
+<script>
+/* Google Analytics: ضعي رقم القياس مكان G-XXXXXXXXXX */
+(()=>{const ID="G-XXXXXXXXXX";if(ID.includes("XXXX"))return;
+const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+ID;document.head.appendChild(s);
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag("js",new Date());gtag("config",ID);
+if(!document.querySelector("#list"))return;
+document.addEventListener("click",e=>{const b=e.target.closest("button,a");if(!b)return;
+if(b.dataset.add!=null)gtag("event","add_item",{item_name:D[b.dataset.add].ar});
+if(b.id==="wa"&&!e.defaultPrevented&&b.hasAttribute("href"))gtag("event","whatsapp_order")});
+let t;document.querySelector("#q").addEventListener("input",e=>{clearTimeout(t);t=setTimeout(()=>{const v=e.target.value.trim();if(v.length>1)gtag("event","menu_search",{search_term:v})},1500)});
+})();
+</script>
+</body>
+</html>
