@@ -331,6 +331,19 @@ addEventListener("storage",e=>{if(e.key=="yc"){loadCart();renderCart()}});
 addEventListener("pageshow",e=>{if(e.persisted){loadCart();renderCart()}});
 apply();
 </script>
+<script>
+/* Google Analytics: ضعي رقم القياس مكان G-XXXXXXXXXX */
+(()=>{const ID="G-XXXXXXXXXX";if(ID.includes("XXXX"))return;
+const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+ID;document.head.appendChild(s);
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag("js",new Date());gtag("config",ID);
+if(!document.querySelector("#list"))return;
+document.addEventListener("click",e=>{const b=e.target.closest("button,a");if(!b)return;
+if(b.dataset.add!=null)gtag("event","add_item",{item_name:D[b.dataset.add].ar});
+if(b.id==="wa"&&!e.defaultPrevented&&b.hasAttribute("href"))gtag("event","whatsapp_order")});
+let t;document.querySelector("#q").addEventListener("input",e=>{clearTimeout(t);t=setTimeout(()=>{const v=e.target.value.trim();if(v.length>1)gtag("event","menu_search",{search_term:v})},1500)});
+})();
+</script>
 </body>
 </html>
 
