@@ -78,8 +78,8 @@ F.addEventListener("submit",async e=>{e.preventDefault();
 const digits=F.phone.value.replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/[\s()-]/g,"");
 if(!/^(07[789]\d{7}|(\+|00)\d{8,15})$/.test(digits)){$("#err").textContent=en?"Check the phone number, e.g. 0791234567.":"تأكد من رقم الهاتف، مثال: 0791234567";F.phone.focus();return}
 F.phone.value=digits;const b=F.querySelector("button");b.disabled=true;
-try{const r=await fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(F)).toString()});
-if(!r.ok)throw 0;F.hidden=true;$("#done").hidden=false;scrollTo(0,0)}
+try{const r=await fetch("https://script.google.com/macros/s/AKfycbwPEnmGftJwqxJ-soC8rGkSvya1gWadeHyWmKtJ24Hn8j7dEHED6_nqjjJDnkgPseps/exec",{method:"POST",body:new URLSearchParams(new FormData(F))});
+if(!r.ok||await r.text()!=="ok")throw 0;F.hidden=true;$("#done").hidden=false;scrollTo(0,0)}
 catch(x){b.disabled=false;$("#err").textContent=en?"Your rating was not sent. Check your connection and try again.":"ما انبعت التقييم. تأكد من الإنترنت وجرب مرة ثانية."}});
 </script>
 <script>
