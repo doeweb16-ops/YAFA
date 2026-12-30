@@ -1,8 +1,15 @@
 <!DOCTYPE html>
+<!--
+  تصميم وبرمجة الموقع © 2026 doeweb16-ops. جميع الحقوق محفوظة.
+  يُمنع نسخ التصميم أو الكود أو إعادة استخدامه دون إذن خطي.
+  الاسم والشعار والصور والمنيو ملك يافا كوفي هاوس.
+-->
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="author" content="doeweb16-ops">
+<link rel="icon" href="assets/logo.png">
 <title>قيّم تجربتك في يافا</title>
 <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;500;700&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -63,10 +70,12 @@ input[type=text],input[type=tel],textarea{width:100%;font:inherit;color:var(--in
 <label class="card" style="display:block"><span class="q" data-en="Name">الاسم</span><input type="text" name="name" autocomplete="name" maxlength="60"></label>
 <label class="card" style="display:block"><span class="q" data-en="Phone number * (e.g. 0791234567)">رقم الهاتف * (مثال: 0791234567)</span><input type="tel" name="phone" dir="ltr" autocomplete="tel" required maxlength="20"></label>
 <div class="card"><p class="q" data-en="Offers and news">العروض والأخبار</p><label style="clear:both;display:block"><input type="checkbox" name="offers" value="نعم"> <span data-en="I agree to receive Yafa offers and news on WhatsApp">موافق أستلم عروض وأخبار يافا على واتساب</span></label></div>
+<p data-en="Your details are used only to follow up on your rating, and for offers if you agree.">معلوماتك بنستخدمها بس لمتابعة تقييمك، وللعروض إذا وافقت.</p>
 <p id="err" role="alert"></p>
 <button class="btn" data-en="Send">إرسال</button>
 </form>
 <div class="card" id="done" hidden><h2 data-en="Thank you, your rating was sent 🤎">شكراً إلك، وصلنا تقييمك 🤎</h2><p><a href="index.html" data-en="Back to the site">الرجوع للموقع</a></p></div>
+<footer style="text-align:center;color:var(--mut)"><small data-en="Website design and code © 2026 doeweb16-ops. All rights reserved.">تصميم وبرمجة الموقع © 2026 doeweb16-ops. جميع الحقوق محفوظة.</small></footer>
 </main>
 <script>
 const $=s=>document.querySelector(s),F=$("form");

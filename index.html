@@ -1,12 +1,17 @@
 <!DOCTYPE html>
+<!--
+  تصميم وبرمجة الموقع © 2026 doeweb16-ops. جميع الحقوق محفوظة.
+  يُمنع نسخ التصميم أو الكود أو إعادة استخدامه دون إذن خطي.
+  الاسم والشعار والصور والمنيو ملك يافا كوفي هاوس.
+-->
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <link rel="preload" as="image" href="assets/hero.jpg">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<!-- This site is hosted on Netlify. Anyone can build and deploy a site
-     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=624406a2-cc70-4272-b2d5-3c723f11e227
-     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="author" content="doeweb16-ops">
+<link rel="icon" href="assets/logo.png">
+<meta name="description" content="يافا كوفي هاوس: قهوة مختصة وحلويات. تصفح المنيو بالأسعار واطلب عبر واتساب.">
 <title>يافا كوفي هاوس | Yafa Coffee House</title>
 <meta name="claude:search" content="Bilingual (Arabic and English) website for Yafa Coffee House, a specialty coffee shop in Jordan. Browse a smart searchable menu with prices in JOD, build an order and send it on WhatsApp, read signature drinks, watch videos, and find contact links. Has day and night mode, text-size controls. Similar to a premium cafe brand site.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -164,7 +169,7 @@ html[dir=rtl] #cart{--hide:100%}html[dir=ltr] #cart{--hide:-100%}
 <a class="vc" href="https://maps.app.goo.gl/qXBvZSrMN2VhjCKU6" target="_blank" rel="noopener"><b data-i="map"></b><span>Google Maps</span></a>
 </div></section>
 </main>
-<footer>© 2026 <span data-i="brand"></span></footer>
+<footer>© 2026 <span data-i="brand"></span><br><small data-i="dev"></small></footer>
 <button id="fab"></button>
 <button id="up" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <aside id="cart" aria-label="Order"><div class="row"><h2 data-i="ord" style="flex:1"></h2><button class="tb" id="cx" aria-label="Close">✕</button></div>
@@ -180,8 +185,8 @@ html[dir=rtl] #cart{--hide:100%}html[dir=ltr] #cart{--hide:-100%}
 
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const T={ar:{brand:"يافا كوفي هاوس",n1:"المميزات",n2:"المنيو",n3:"لحظات",n4:"زورونا",h1:"مكانك المفضل الجديد",hp:"قهوة مختصة بنكهة يافا، وأجواء تشبه البيت.",t1:"أجواء دافئة",t2:"قهوة مختصة",t3:"لحظات لا تُنسى",c1:"تصفح المنيو",c2:"كيف توصلنا",s1:"أربعة أشياء لازم تجربها",s2:"اختيارنا لك من أول زيارة.",m1:"المنيو الذكي",m2:"ابحث، صفّي حسب مزاجك، وجهّز طلبك بضغطة.",med:"وسط",lrg:"كبير",jod:"جميع الأسعار بالدينار الأردني",v1:"لحظات من يافا",x1:"بانتظارك",x2:"تواصل معنا أو تعال زورنا.",call:"اتصل بنا",map:"الموقع",ord:"طلبي",tot:"المجموع",send:"أرسل الطلب عبر واتساب",ph:"ابحث عن مشروب أو حلى…",lang:"EN",cart:"طلبي",empty:"السلة فارغة. أضف شيئاً من المنيو.",none:"ما لقينا شي بهالاسم، جرب كلمة ثانية.",warm:"أبي شي دافي",fresh:"أبي شي منعش",sweet:"مزاجي حلو",budget:"أقل من 2.50",sur:"فاجئني",try:"جرّب",d:"دينار",ord2:"طلب من موقع يافا",rate:"قيّم تجربتك في يافا",oname:"الاسم",otype:"طريقة الطلب",tin:"داخل المحل",tout:"استلام من المحل",otable:"رقم الطاولة",otime:"وقت الاستلام",onote:"ملاحظات (سكر، حليب، ثلج…)",clear:"تفريغ السلة",sure:"اضغط مرة ثانية للتأكيد",needName:"اكتب اسمك قبل الإرسال.",needTable:"اكتب رقم الطاولة."},
-en:{brand:"Yafa Coffee House",n1:"Signature",n2:"Menu",n3:"Moments",n4:"Visit",h1:"Your new favorite spot",hp:"Specialty coffee with a Yafa soul, in a room that feels like home.",t1:"Warm ambiance",t2:"Specialty coffee",t3:"Memorable moments",c1:"Browse the menu",c2:"Find us",s1:"Four things to try",s2:"Our picks for your first visit.",m1:"The smart menu",m2:"Search, filter by mood, and build your order in a tap.",med:"Medium",lrg:"Large",jod:"All prices in JOD",v1:"Moments at Yafa",x1:"We’re waiting for you",x2:"Call us or come say hello.",call:"Call us",map:"Location",ord:"My order",tot:"Total",send:"Send order on WhatsApp",ph:"Search a drink or dessert…",lang:"عربي",cart:"My order",empty:"Your order is empty. Add something from the menu.",none:"Nothing matches that. Try another word.",warm:"Something warm",fresh:"Something fresh",sweet:"I’m in a sweet mood",budget:"Under 2.50",sur:"Surprise me",try:"Try",d:"JOD",ord2:"Order from Yafa website",rate:"Rate your Yafa visit",oname:"Name",otype:"Order type",tin:"Dine in",tout:"Pick up",otable:"Table number",otime:"Pickup time",onote:"Notes (sugar, milk, ice…)",clear:"Empty the order",sure:"Tap again to confirm",needName:"Enter your name before sending.",needTable:"Enter your table number."}};
+const T={ar:{brand:"يافا كوفي هاوس",dev:"تصميم وبرمجة الموقع © 2026 doeweb16-ops. جميع الحقوق محفوظة.",n1:"المميزات",n2:"المنيو",n3:"لحظات",n4:"زورونا",h1:"مكانك المفضل الجديد",hp:"قهوة مختصة بنكهة يافا، وأجواء تشبه البيت.",t1:"أجواء دافئة",t2:"قهوة مختصة",t3:"لحظات لا تُنسى",c1:"تصفح المنيو",c2:"كيف توصلنا",s1:"أربعة أشياء لازم تجربها",s2:"اختيارنا لك من أول زيارة.",m1:"المنيو الذكي",m2:"ابحث، صفّي حسب مزاجك، وجهّز طلبك بضغطة.",med:"وسط",lrg:"كبير",jod:"جميع الأسعار بالدينار الأردني",v1:"لحظات من يافا",x1:"بانتظارك",x2:"تواصل معنا أو تعال زورنا.",call:"اتصل بنا",map:"الموقع",ord:"طلبي",tot:"المجموع",send:"أرسل الطلب عبر واتساب",ph:"ابحث عن مشروب أو حلى…",lang:"EN",cart:"طلبي",empty:"السلة فارغة. أضف شيئاً من المنيو.",none:"ما لقينا شي بهالاسم، جرب كلمة ثانية.",warm:"أبي شي دافي",fresh:"أبي شي منعش",sweet:"مزاجي حلو",budget:"أقل من 2.50",sur:"فاجئني",try:"جرّب",d:"دينار",ord2:"طلب من موقع يافا",rate:"قيّم تجربتك في يافا",oname:"الاسم",otype:"طريقة الطلب",tin:"داخل المحل",tout:"استلام من المحل",otable:"رقم الطاولة",otime:"وقت الاستلام",onote:"ملاحظات (سكر، حليب، ثلج…)",clear:"تفريغ السلة",sure:"اضغط مرة ثانية للتأكيد",needName:"اكتب اسمك قبل الإرسال.",needTable:"اكتب رقم الطاولة."},
+en:{brand:"Yafa Coffee House",dev:"Website design and code © 2026 doeweb16-ops. All rights reserved.",n1:"Signature",n2:"Menu",n3:"Moments",n4:"Visit",h1:"Your new favorite spot",hp:"Specialty coffee with a Yafa soul, in a room that feels like home.",t1:"Warm ambiance",t2:"Specialty coffee",t3:"Memorable moments",c1:"Browse the menu",c2:"Find us",s1:"Four things to try",s2:"Our picks for your first visit.",m1:"The smart menu",m2:"Search, filter by mood, and build your order in a tap.",med:"Medium",lrg:"Large",jod:"All prices in JOD",v1:"Moments at Yafa",x1:"We’re waiting for you",x2:"Call us or come say hello.",call:"Call us",map:"Location",ord:"My order",tot:"Total",send:"Send order on WhatsApp",ph:"Search a drink or dessert…",lang:"عربي",cart:"My order",empty:"Your order is empty. Add something from the menu.",none:"Nothing matches that. Try another word.",warm:"Something warm",fresh:"Something fresh",sweet:"I’m in a sweet mood",budget:"Under 2.50",sur:"Surprise me",try:"Try",d:"JOD",ord2:"Order from Yafa website",rate:"Rate your Yafa visit",oname:"Name",otype:"Order type",tin:"Dine in",tout:"Pick up",otable:"Table number",otime:"Pickup time",onote:"Notes (sugar, milk, ice…)",clear:"Empty the order",sure:"Tap again to confirm",needName:"Enter your name before sending.",needTable:"Enter your table number."}};
 const CAT={hot:["Hot drinks","المشروبات الساخنة"],cold:["Cold drinks","المشروبات الباردة"],milk:["Milkshakes","ميلك شيك"],frappe:["Frappe","فرابيه"],smooth:["Smoothies","سموذي"],chilled:["Chilled drinks","مشروبات منعشة"],bakery:["Bakery","المخبوزات"],dessert:["Yafa desserts","حلويات يافا"],addon:["Add-ons","إضافات"]};
 const D=`hot|Americano|أمريكانو|1.75|2.25
 hot|Cortado|كورتادو|1.5|
